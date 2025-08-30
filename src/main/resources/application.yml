@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: poc-authorization-server
+  datasource:
+    url: ${database_url}
+    username: ${database_username}
+    password: ${database_password}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+server:
+  port: 9000
